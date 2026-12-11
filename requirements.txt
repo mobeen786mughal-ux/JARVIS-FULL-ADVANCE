@@ -1,0 +1,8 @@
+pyttsx3
+groq
+psutil
+pyautogui
+Pillow
+SpeechRecognition
+opencv-python
+mediapipe
